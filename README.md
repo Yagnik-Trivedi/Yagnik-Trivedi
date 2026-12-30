@@ -10,6 +10,13 @@ I'm a third-year computer science student at Ahmedabad University. I build AI pr
 
 Code: [Twine](https://github.com/Yagnik-Trivedi/dating-agent), [PK Sompura](https://github.com/PK-Sompura-Architects/PK-Sompura), [The Privacy Toolkit](https://github.com/Yagnik-Trivedi/The-Privacy-Toolkit)
 
+Open source, and looking for contributors:
+
+- [SiteTailor](https://github.com/Yagnik-Trivedi/sitetailor): describe a business, get a finished website, made by small AI models on your own computer
+- [DocuMind](https://github.com/Yagnik-Trivedi/documind-oss): ask questions about your documents, with the exact page for every answer
+- [KaagazKit](https://github.com/Yagnik-Trivedi/kaagazkit): checklists and correctly sized files for Indian government forms ([try it](https://yagnik-trivedi.github.io/kaagazkit/))
+- [The Privacy Toolkit](https://github.com/Yagnik-Trivedi/The-Privacy-Toolkit): clean photos and links before you share them ([try it](https://theprivacytoolkit.netlify.app))
+
 ## Open source street
 
 One floor for every pull request of mine that got merged. Click a building to read them.
