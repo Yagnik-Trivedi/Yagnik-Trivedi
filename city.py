@@ -192,20 +192,29 @@ def city(days, phone, theme):
     return paint(W, H, f'Hi, I am Yagnik. A city with one building for each day I was active on GitHub. {total}', out + flags, theme)
 
 
+# picture in art/<slug>.txt, then the title and up to three short lines
 LANDMARKS = {
-    'twine': ('Twine', ['Two AI agents have the first', 'conversation, then write you', 'an honest letter.']),
-    'pk-sompura': ('PK Sompura', ['The website for a temple', 'architecture firm in Palitana.']),
-    'privacy-toolkit': ('The Privacy Toolkit', ['Hide notes in images, strip photo', 'metadata, and send notes that', 'burn after reading.']),
-    'shilpshastra': ('Shilpshastra', ['A desktop app for temple', 'measurements, in client use.']),
+    'twine': ('Twine', ['Two AI agents have the', 'first chat, then write you', 'an honest letter.']),
+    'pk-sompura': ('PK Sompura', ['The website for a temple', 'architecture firm in', 'Palitana.']),
+    'privacy-toolkit': ('Privacy Toolkit', ['Clean photos and links', 'before you share them. Send', 'notes that burn.']),
+    'shilpshastra': ('Shilpshastra', ['A desktop app for temple', 'measurements, in client', 'use.']),
+    'documind': ('DocuMind', ['Ask your documents. Get', 'answers that cite the', 'exact page.']),
+    'sitetailor': ('SiteTailor', ['Describe a business, get a', 'website. The AI runs on', 'your own computer.']),
+    'kaagazkit': ('KaagazKit', ['Checklists and correctly', 'sized files for Indian', 'government forms.']),
+    'temple-cad': ('Temple CAD', ['Turns AutoCAD drawings of', 'temples into 3D files for', 'carving. In progress.']),
+    'bluesync': ('BlueSync', ["One laptop's audio, in", 'sync on several devices.', 'In progress.']),
+    'ball-possession': ('Ball possession', ['Which team has the ball?', '32nd of 759 entries at', 'More than a Hack 2027.']),
+    'route-optimization': ('Route optimization', ['Finds routes on real road', 'networks. Course project,', 'team of 5.']),
+    'empty-lot': ('Empty lot', ['This plot is free. Your', 'project could be the next', 'building.']),
 }
 
 
 def landmark(slug, theme):
     title, lines = LANDMARKS[slug]
     art = open(f'{HERE}/art/{slug}.txt', encoding='utf-8').read().strip()
-    out = f'<g transform="translate(0 6)">{art}</g>' + BOLD.draw(title, 28, 402, 33, 'ink', track=-.03)
-    out += ''.join(TEXT.draw(s, 28, 436 + i * 27, 19.5, 'soft') for i, s in enumerate(lines))
-    return paint(420, 512, f'{title}. {" ".join(lines)}', out, theme)
+    out = f'<g transform="translate(0 6)">{art}</g>' + BOLD.draw(title, 26, 406, 38, 'ink', track=-.03)
+    out += ''.join(TEXT.draw(s, 26, 444 + i * 32, 25, 'soft') for i, s in enumerate(lines))
+    return paint(420, 532, f'{title}. {" ".join(lines)}', out, theme)
 
 
 def tower(name, floors, seed, most, theme):
@@ -267,4 +276,5 @@ def main():
     with open(path, 'w', encoding='utf-8', newline='\n') as f: f.write(readme)
 
 
-main()
+if __name__ == '__main__':
+    main()
