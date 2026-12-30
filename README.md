@@ -12,8 +12,8 @@ Code: [Twine](https://github.com/Yagnik-Trivedi/dating-agent), [PK Sompura](http
 
 Open source, and looking for contributors:
 
-- [SiteTailor](https://github.com/Yagnik-Trivedi/sitetailor): describe a business, get a finished website, made by small AI models on your own computer
-- [DocuMind](https://github.com/Yagnik-Trivedi/documind-oss): ask questions about your documents, with the exact page for every answer
+- [SiteTailor](https://github.com/Yagnik-Trivedi/SiteTailor): describe a business, get a finished website, made by small AI models on your own computer
+- [DocuMind](https://github.com/Yagnik-Trivedi/documind): ask questions about your documents, with the exact page for every answer
 - [KaagazKit](https://github.com/Yagnik-Trivedi/kaagazkit): checklists and correctly sized files for Indian government forms ([try it](https://yagnik-trivedi.github.io/kaagazkit/))
 - [The Privacy Toolkit](https://github.com/Yagnik-Trivedi/The-Privacy-Toolkit): clean photos and links before you share them ([try it](https://theprivacytoolkit.netlify.app))
 
