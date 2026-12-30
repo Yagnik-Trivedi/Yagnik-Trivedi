@@ -268,7 +268,7 @@ def main():
         with open(f'{HERE}/img/{name}.svg', 'w', encoding='utf-8', newline='\n') as f: f.write(text)
 
     # links are kept on one line with no spaces, so the buildings stand side by side
-    street = ''.join(f'<a href="https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}">' + picture(f'street-{i + 1}', f'width="97" alt="{repo}: {n} merged"') + '</a>' for i, (repo, n) in enumerate(shown))
+    street = ''.join(f'<a href="https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}">' + picture(f'street-{i + 1}', f'width="94" alt="{repo}: {n} merged"') + '</a>' for i, (repo, n) in enumerate(shown))
     block = f'## {merged.total()} pull requests merged into other people\'s code\n\nOne floor for each merged pull request. Click a building to read them.\n\n<p align="center">{street}</p>'
     path = HERE + '/README.md'
     readme = open(path, encoding='utf-8').read()
