@@ -33,3 +33,7 @@ One floor for each merged pull request. Click a building to read them.
 - [BlueSync](https://github.com/Yagnik-Trivedi/BlueSync): plays one laptop's audio in sync on several Bluetooth devices. In progress
 
 **I work with** Python, C, C++, Java, JavaScript, TypeScript, SQL, React, Next.js, Astro, Tailwind CSS, Flask, Node.js, Firebase and MongoDB.
+
+[![DevTrack rank](https://devtrack.live/api/badge/rank?user=Yagnik-Trivedi)](https://devtrack.live/u/Yagnik-Trivedi)
+[![Coding streak](https://devtrack.live/api/badge/streak-shield?user=Yagnik-Trivedi)](https://devtrack.live/u/Yagnik-Trivedi)
+[![Commits this month](https://devtrack.live/api/badge/commits?user=Yagnik-Trivedi)](https://devtrack.live/u/Yagnik-Trivedi)
