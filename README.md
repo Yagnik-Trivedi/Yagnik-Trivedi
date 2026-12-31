@@ -1,8 +1,8 @@
 <a href="https://yagnik-trivedi.vercel.app"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/city-phone-night.svg"><source media="(max-width: 600px)" srcset="img/city-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="img/city-night.svg"><img src="img/city.svg" width="100%" alt="Hi, I'm Yagnik. A city with one building for each day I was active on GitHub. The busier the day, the taller the building."></picture></a>
 
-<a href="https://yagnik-trivedi.vercel.app"><img src="img/website.svg" height="42" alt="My website"></a> <a href="https://yagnik-trivedi.vercel.app/resume.pdf"><img src="img/resume.svg" height="42" alt="Résumé"></a> <a href="https://www.linkedin.com/in/yagnik-trivedi-892746320"><img src="img/linkedin.svg" height="42" alt="LinkedIn"></a> <a href="mailto:trivediyagnik8@gmail.com"><img src="img/email.svg" height="42" alt="Email me"></a>
+<p align="center"><a href="https://yagnik-trivedi.vercel.app"><img src="img/website.svg" height="42" alt="My website"></a> <a href="https://yagnik-trivedi.vercel.app/resume.pdf"><img src="img/resume.svg" height="42" alt="Résumé"></a> <a href="https://www.linkedin.com/in/yagnik-trivedi-892746320"><img src="img/linkedin.svg" height="42" alt="LinkedIn"></a> <a href="mailto:trivediyagnik8@gmail.com"><img src="img/email.svg" height="42" alt="Email me"></a></p>
 
-I'm studying B.Tech Computer Science at Ahmedabad University. I build websites and apps, and I fix bugs in open source. I'm open to internships and full-time roles.
+I'm studying B.Tech Computer Science at Ahmedabad University. I build websites and apps, and I also contribute in open source projects. I'm open to internships.
 
 ## Landmarks
 
