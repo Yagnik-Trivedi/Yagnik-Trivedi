@@ -2,38 +2,40 @@
 
 <p align="center"><a href="https://yagnik-trivedi.vercel.app"><img src="img/website.svg" height="42" alt="My website"></a> <a href="https://yagnik-trivedi.vercel.app/resume.pdf"><img src="img/resume.svg" height="42" alt="Résumé"></a> <a href="https://www.linkedin.com/in/yagnik-trivedi-892746320"><img src="img/linkedin.svg" height="42" alt="LinkedIn"></a> <a href="mailto:trivediyagnik8@gmail.com"><img src="img/email.svg" height="42" alt="Email me"></a></p>
 
-I'm a B.Tech Computer Science student at Ahmedabad University. I build web apps, desktop apps and AI tools, and I have pull requests merged in JupyterLab, xarray, Grafana, Kornia and Apache Beam.
+I am a B.Tech Computer Science student at Ahmedabad University. I develop web applications, desktop software and AI tools, and I contribute to open source, with pull requests merged into JupyterLab, xarray, Grafana, Kornia and Apache Beam.
 
-**I'm looking for an internship for summer 2027.** [Email me](mailto:trivediyagnik8@gmail.com) or read my [résumé](https://yagnik-trivedi.vercel.app/resume.pdf).
+**I am seeking a software engineering or AI/ML internship for summer 2027.** Please see my [résumé](https://yagnik-trivedi.vercel.app/resume.pdf) or contact me by [email](mailto:trivediyagnik8@gmail.com).
 
 <!-- street -->
-## 22 pull requests merged into other people's code
+## Open source contributions
 
-One floor for each merged pull request. Click a building to read them.
+22 pull requests merged into external projects. Each floor represents one merged pull request. Select a building to view them.
 
 <p align="center"><a href="https://github.com/jupyterlab/jupyterlab/pulls?q=is%3Apr+is%3Amerged+author%3AYagnik-Trivedi"><picture><source media="(prefers-color-scheme: dark)" srcset="img/street-jupyterlab-night.svg"><img src="img/street-jupyterlab.svg" width="87" alt="jupyterlab/jupyterlab: 7 merged"></picture></a><a href="https://github.com/pydata/xarray/pulls?q=is%3Apr+is%3Amerged+author%3AYagnik-Trivedi"><picture><source media="(prefers-color-scheme: dark)" srcset="img/street-xarray-night.svg"><img src="img/street-xarray.svg" width="87" alt="pydata/xarray: 4 merged"></picture></a><a href="https://github.com/grafana/grafana/pulls?q=is%3Apr+is%3Amerged+author%3AYagnik-Trivedi"><picture><source media="(prefers-color-scheme: dark)" srcset="img/street-grafana-night.svg"><img src="img/street-grafana.svg" width="87" alt="grafana/grafana: 4 merged"></picture></a><a href="https://github.com/kornia/kornia/pulls?q=is%3Apr+is%3Amerged+author%3AYagnik-Trivedi"><picture><source media="(prefers-color-scheme: dark)" srcset="img/street-kornia-night.svg"><img src="img/street-kornia.svg" width="87" alt="kornia/kornia: 3 merged"></picture></a><a href="https://github.com/Priyanshu-byte-coder/devtrack/pulls?q=is%3Apr+is%3Amerged+author%3AYagnik-Trivedi"><picture><source media="(prefers-color-scheme: dark)" srcset="img/street-devtrack-night.svg"><img src="img/street-devtrack.svg" width="87" alt="Priyanshu-byte-coder/devtrack: 2 merged"></picture></a><a href="https://github.com/apache/beam/pulls?q=is%3Apr+is%3Amerged+author%3AYagnik-Trivedi"><picture><source media="(prefers-color-scheme: dark)" srcset="img/street-beam-night.svg"><img src="img/street-beam.svg" width="87" alt="apache/beam: 1 merged"></picture></a><a href="https://github.com/jaegertracing/jaeger-ui/pulls?q=is%3Apr+is%3Amerged+author%3AYagnik-Trivedi"><picture><source media="(prefers-color-scheme: dark)" srcset="img/street-jaeger-ui-night.svg"><img src="img/street-jaeger-ui.svg" width="87" alt="jaegertracing/jaeger-ui: 1 merged"></picture></a></p>
 <!-- /street -->
 
-## Landmarks
+## Projects
 
-Click a building to open its code.
+Select a project to view its source code.
 
 <p align="center"><a href="https://github.com/Yagnik-Trivedi/dating-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="img/twine-night.svg"><img src="img/twine.svg" width="220" alt="Twine: two AI agents have the first conversation, then write you an honest letter"></picture></a> <a href="https://github.com/PK-Sompura-Architects/PK-Sompura"><picture><source media="(prefers-color-scheme: dark)" srcset="img/pk-sompura-night.svg"><img src="img/pk-sompura.svg" width="220" alt="PK Sompura: the website for a temple architecture firm in Palitana"></picture></a> <a href="https://github.com/Yagnik-Trivedi/The-Privacy-Toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="img/privacy-toolkit-night.svg"><img src="img/privacy-toolkit.svg" width="220" alt="The Privacy Toolkit: clean photos and links before you share them, and send notes that burn after reading"></picture></a> <a href="https://github.com/Yagnik-Trivedi/shilpshastra-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="img/shilpshastra-night.svg"><img src="img/shilpshastra.svg" width="220" alt="Shilpshastra: a desktop app for temple measurements, in client use"></picture></a> <a href="https://github.com/Yagnik-Trivedi/documind"><picture><source media="(prefers-color-scheme: dark)" srcset="img/documind-night.svg"><img src="img/documind.svg" width="220" alt="DocuMind: ask your documents questions and get answers that cite the exact page"></picture></a> <a href="https://github.com/Yagnik-Trivedi/SiteTailor"><picture><source media="(prefers-color-scheme: dark)" srcset="img/sitetailor-night.svg"><img src="img/sitetailor.svg" width="220" alt="SiteTailor: describe a business and get a finished website, made by small AI models on your own computer"></picture></a> <a href="https://github.com/Yagnik-Trivedi/kaagazkit"><picture><source media="(prefers-color-scheme: dark)" srcset="img/kaagazkit-night.svg"><img src="img/kaagazkit.svg" width="220" alt="KaagazKit: checklists and correctly sized files for Indian government forms"></picture></a> <a href="https://github.com/Yagnik-Trivedi/temple-cad"><picture><source media="(prefers-color-scheme: dark)" srcset="img/temple-cad-night.svg"><img src="img/temple-cad.svg" width="220" alt="Temple CAD: turns AutoCAD drawings of temples into 3D files for carving. In progress"></picture></a> <a href="https://github.com/Yagnik-Trivedi/BlueSync"><picture><source media="(prefers-color-scheme: dark)" srcset="img/bluesync-night.svg"><img src="img/bluesync.svg" width="220" alt="BlueSync: plays one laptop's audio in sync on several devices. In progress"></picture></a> <a href="https://github.com/Swayam-27/mtah2027-possession"><picture><source media="(prefers-color-scheme: dark)" srcset="img/ball-possession-night.svg"><img src="img/ball-possession.svg" width="220" alt="Ball possession: works out which team has the ball from FC Barcelona tracking data. 32nd of 759 entries at More than a Hack 2027"></picture></a> <a href="https://github.com/codesensei404/G8_S1_ITS"><picture><source media="(prefers-color-scheme: dark)" srcset="img/route-optimization-night.svg"><img src="img/route-optimization.svg" width="220" alt="Route optimization: Dijkstra against a randomized routing model on real road networks. Course project by a team of 5"></picture></a> <a href="mailto:trivediyagnik8@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/empty-lot-night.svg"><img src="img/empty-lot.svg" width="220" alt="Empty lot: your project could be the next building. Hire me"></picture></a></p>
 
-## Try them live
+## Live demos
 
-- [Twine](https://twine-ai.vercel.app): two AI agents have the first conversation, then write you an honest letter
-- [DocuMind](https://documind-demo-c273.onrender.com): ask your documents questions and get the exact page for every answer
-- [KaagazKit](https://yagnik-trivedi.github.io/kaagazkit/): checklists and correctly sized files for Indian government forms
-- [The Privacy Toolkit](https://theprivacytoolkit.netlify.app): clean photos and links before you share them
-- [Damn Good Toolkit](https://yagnik-trivedi.github.io/damn-good-toolkit-download/): photo, PDF, video and audio tools that run on your own computer
-- [PK Sompura](https://pk-sompura.vercel.app): the website of a temple architecture firm
-- [Route optimization](https://codesensei404.github.io/G8_S1_ITS/): finds routes on real road networks, a course project by a team of 5
+- [Twine](https://twine-ai.vercel.app): AI agents hold the first conversation between two matches, then report on their compatibility
+- [DocuMind](https://documind-demo-c273.onrender.com): document question answering with page-level citations (the demo takes about 30 seconds to start)
+- [KaagazKit](https://yagnik-trivedi.github.io/kaagazkit/): document checklists and file resizing for Indian government forms
+- [The Privacy Toolkit](https://theprivacytoolkit.netlify.app): removes hidden data from photos and links before sharing
+- [Damn Good Toolkit](https://yagnik-trivedi.github.io/damn-good-toolkit-download/): photo, PDF, video and audio tools that process files on the user's own device
+- [PK Sompura](https://pk-sompura.vercel.app): website for a temple architecture firm in Palitana, Gujarat
+- [Route optimization](https://codesensei404.github.io/G8_S1_ITS/): route finding on real road networks (course project, team of 5)
 
-## Contributors welcome
+## Contributing
 
-[SiteTailor](https://github.com/Yagnik-Trivedi/SiteTailor), [DocuMind](https://github.com/Yagnik-Trivedi/documind), [KaagazKit](https://github.com/Yagnik-Trivedi/kaagazkit) and [The Privacy Toolkit](https://github.com/Yagnik-Trivedi/The-Privacy-Toolkit) are open source. Pull requests are welcome.
+[SiteTailor](https://github.com/Yagnik-Trivedi/SiteTailor), [DocuMind](https://github.com/Yagnik-Trivedi/documind), [KaagazKit](https://github.com/Yagnik-Trivedi/kaagazkit) and [The Privacy Toolkit](https://github.com/Yagnik-Trivedi/The-Privacy-Toolkit) are open source and welcome contributions.
 
-**I work with** Python, C, C++, Java, JavaScript, TypeScript, SQL, React, Next.js, Astro, Tailwind CSS, Flask, Node.js, Firebase and MongoDB.
+## Technical skills
+
+Python, C, C++, Java, JavaScript, TypeScript, SQL, React, Next.js, Astro, Tailwind CSS, Flask, Node.js, Firebase and MongoDB.
 
 [![DevTrack rank this week](https://devtrack.live/api/badge/rank?user=Yagnik-Trivedi&board=week)](https://devtrack.live/u/Yagnik-Trivedi)

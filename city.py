@@ -269,7 +269,7 @@ def main():
 
     # links are kept on one line with no spaces, so the buildings stand side by side
     street = ''.join(f'<a href="https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}">' + picture('street-' + repo.split('/')[1], f'width="87" alt="{repo}: {n} merged"') + '</a>' for repo, n in shown)
-    block = f'## {merged.total()} pull requests merged into other people\'s code\n\nOne floor for each merged pull request. Click a building to read them.\n\n<p align="center">{street}</p>'
+    block = f'## Open source contributions\n\n{merged.total()} pull requests merged into external projects. Each floor represents one merged pull request. Select a building to view them.\n\n<p align="center">{street}</p>'
     path = HERE + '/README.md'
     readme = open(path, encoding='utf-8').read()
     readme = re.sub(r'(<!-- street -->).*?(<!-- /street -->)', lambda m: f'{m[1]}\n{block}\n{m[2]}', readme, flags=re.S)
