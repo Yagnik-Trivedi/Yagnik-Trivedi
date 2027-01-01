@@ -1,5 +1,5 @@
 """Draws the profile images from GitHub data, in the style of yagnik-trivedi.vercel.app.
-Run every day by .github/workflows/city.yml.
+Run twice a day by .github/workflows/city.yml.
 
 python city.py               fetch live data (needs GITHUB_TOKEN)
 python city.py sample.json   use a saved GraphQL answer
