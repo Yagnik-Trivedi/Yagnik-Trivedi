@@ -1,7 +1,7 @@
 name: Redraw the city
 on:
   schedule:
-    - cron: '47 0,6,12,18 * * *' # 06:17, 12:17, 18:17 and 00:17 in India
+    - cron: '47 */2 * * *' # every 2 hours, at 17 minutes past in India
   workflow_dispatch:
 permissions:
   contents: write
